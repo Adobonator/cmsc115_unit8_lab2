@@ -2,8 +2,7 @@
 
 ## GitHub Repo
 
-URL for your Unit 8 Lab 2 GitHub repo:
-
+https://github.com/Adobonator/cmsc115_unit8_lab2
 
 ## Iteration 1
 
