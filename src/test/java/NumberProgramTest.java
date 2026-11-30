@@ -6,25 +6,25 @@ public class NumberProgramTest {
     @Test
     public void testBasicArray() {
         int[] values = {3, 7, 2, 9, 5};
-        assertEquals(9, NumberProgram.findResult(values));
+        assertEquals(9, NumberProgram.findMax(values));
     }
 
     @Test
     public void testNegativeNumbers() {
         int[] values = {-10, -3, -50, -1};
-        assertEquals(-1, NumberProgram.findResult(values));
+        assertEquals(-1, NumberProgram.findMax(values));
     }
 
     @Test
     public void testSingleValue() {
         int[] values = {42};
-        assertEquals(42, NumberProgram.findResult(values));
+        assertEquals(42, NumberProgram.findMax(values));
     }
 
     @Test
     public void testEmptyArray() {
         int[] values = {};
-        assertEquals(Integer.MIN_VALUE, NumberProgram.findResult(values));
+        assertEquals(Integer.MIN_VALUE, NumberProgram.findMax(values));
     }
 
 }

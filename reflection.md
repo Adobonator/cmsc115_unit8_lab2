@@ -23,17 +23,18 @@ https://github.com/Adobonator/cmsc115_unit8_lab2
 
 ## Iteration 2
 
-What changed:
--
+### What changed:
+- Now 3 tests passed: testBasicArray(), testSingleValue(), testNegativeNumbers().
+- 1 test failed: testEmptyArray().
 
-What improved:
--
+### What improved:
+- It was able to create an array that worked as well handle negatives values if given as input.
 
-What still failed and why:
--
+### What still failed and why:
+- testEmptyArray() still failed. It created a statement to avoid null or empty arrays, but it failed to work.
 
-Commit message:
--
+### Commit message:
+- Iteration 2: largest value implementation.
 
 ---
 
