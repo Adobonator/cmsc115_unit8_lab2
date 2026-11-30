@@ -6,17 +6,18 @@ https://github.com/Adobonator/cmsc115_unit8_lab2
 
 ## Iteration 1
 
-What the AI code does:
--
+### What the AI code does:
+- The AI code without knowing what calculation findResult() does, created a template that handles null or empty arrays and compute the sum of values by default.
 
-Tests passed/failed:
--
+### Tests passed/failed:
+- Tests that failed: testBasicArray(), testEmptyArray(), testNegativeNumbers().
+- Test that passed: testSingleValue().
 
-What surprised you:
--
+### What surprised you:
+- It surprised me that with a very vague prompt, it managed to create a method that it made at least 1 test pass.
 
-Commit message:
--
+### Commit message:
+- Iteration 1: AI-generated implementation.
 
 ---
 
