@@ -9,10 +9,8 @@ public class NumberProgram {
     }
 
     public static int findMax(int[] values) {
-
         if (values == null || values.length == 0) {
-            throw new IllegalArgumentException("Array must not be null or empty.");
-        }
+            return Integer.MIN_VALUE; }
 
         int max = values[0];
         for (int i = 1; i < values.length; i++) {
