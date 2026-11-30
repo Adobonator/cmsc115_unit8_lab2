@@ -1,207 +1,66 @@
-# Lab: AI + JUnit + Git Iteration 
+# Reflection – AI Number Program Lab
 
-## Objective
+## GitHub Repo
 
-In this lab, you will use an AI tool, JUnit tests, and Git to build and improve a Java method across 3 iterations.
+https://github.com/Adobonator/cmsc115_unit8_lab2
 
-You will:
-- Use AI to generate code
-- Run JUnit tests to evaluate correctness
-- Improve code through iteration
-- Track changes using Git commits
-- Document your work in `reflection.md`
+## Iteration 1
 
----
+### What the AI code does:
+- The AI code without knowing what calculation findResult() does, created a template that handles null or empty arrays and compute the sum of values by default.
 
-## Starter Project
+### Tests passed/failed:
+- Tests that failed: testBasicArray(), testEmptyArray(), testNegativeNumbers().
+- Test that passed: testSingleValue().
 
-You are given:
-- NumberProgram.java (contains empty method)
-- NumberProgramTest.java (JUnit tests already written)
-- reflection.md (you will complete this file)
+### What surprised you:
+- It surprised me that with a very vague prompt, it managed to create a method that it made at least 1 test pass.
 
-Do not modify the test file.
+### Commit message:
+- Iteration 1: AI-generated implementation.
 
 ---
 
-# Setup
+## Iteration 2
 
-## Step 0.1: Open Project
+### What changed:
+- Now 3 tests passed: testBasicArray(), testSingleValue(), testNegativeNumbers().
+- 1 test failed: testEmptyArray().
 
-Open the starter project in IntelliJ.
+### What improved:
+- It was able to create an array that worked as well handle negatives values if given as input.
 
-Verify:
-- NumberProgram.java exists
-- NumberProgramTest.java exists
-- reflection.md exists
+### What still failed and why:
+- testEmptyArray() still failed. It created a statement to avoid null or empty arrays, but it failed to work.
 
----
-
-## Step 0.2: Share Project on GitHub
-
-In IntelliJ:
-1. Enable Git version control if prompted
-2. Sign in to GitHub if needed
-3. Select “Share Project on GitHub”
-4. Create repository named:
-
-cmsc115_unit8_lab2
-
-5. Push project to GitHub
+### Commit message:
+- Iteration 2: largest value implementation.
 
 ---
 
-## Step 0.3: Initial Commit
+## Iteration 3
 
-Commit and push the starter project.
+### Final behavior:
+- All tests passed with no error or issues.
 
-Commit message:
-Initial starter project with reflection file
+### What was fixed:
+- Because the test for testEmptyArray was expecting 'Integer.MIN_VALUE' it failed the first time. Now because the prompt specify it to make it that way the test finally passed.
 
----
+### What you learned:
+- I learned that AI is capable enough to fill in the blanks get a template started for further modification or changes. However, I still need to have an understanding of the underlying code to catch mistakes that the AI generates. Also, if I am to write a prompt, it helps to be as specific as possible to avoid simple mistakes and get a more solid template to work off of.
 
-# Iteration Process (Repeat 3 Times)
-
-Each iteration follows the same steps:
-
----
-
-# Iteration 1
-
-## Step 1: Use AI Tool
-
-Use an AI tool (ChatGPT, Copilot, or IntelliJ AI Assistant).
-
-Enter this prompt:
-
-Write a Java class named NumberProgram that includes the following method:
-
-public static int findResult(int[] values)
+### Commit message:
+- Iteration 3: final version passing all tests.
 
 ---
 
-## Step 2: Update Code
-Replace the method in NumberProgram.java with the AI-generated code.
+## Final Reflection
 
----
-
-## Step 3: Run Tests
-Run JUnit tests and record results.
-
----
-
-## Step 4: Update reflection.md
-Enter the URL for your GitHub Unit 8 Lab 2 repo at the top of the file.
-
-Complete the Iteration 1 section:
-- What the AI code does
-- Which tests passed or failed
-- What surprised you
-- Commit message used
-
----
-
-## Step 5: Commit
-
-Commit and push changes.
-
-Commit message:
-Iteration 1: AI-generated implementation
-
----
-
-# Iteration 2
-
-## Step 1: Use AI Tool
-
-Enter this prompt:
-
-Write a Java method that returns the largest integer in an array.
-
----
-
-## Step 2: Update Code
-Replace method with new AI-generated code.
-
----
-
-## Step 3: Run Tests
-Run JUnit tests and record results.
-
----
-
-## Step 4: Update reflection.md
-Complete Iteration 2 section:
-- What changed
-- What improved
-- What still failed and why
-- Commit message used
-
----
-
-## Step 5: Commit
-
-Commit message:
-Iteration 2: largest value implementation
-
----
-
-# Iteration 3
-
-## Step 1: Use AI Tool
-
-Enter this prompt:
-
-Modify the method so that if the array is empty, it returns Integer.MIN_VALUE.
-
----
-
-## Step 2: Update Code
-Fix or update method so all tests pass.
-
----
-
-## Step 3: Run Tests
-Confirm all JUnit tests pass.
-
----
-
-## Step 4: Update reflection.md
-Complete Iteration 3 section:
-- Final behavior of the program
-- What was fixed
-- What you learned
-- Commit message used
-
----
-
-## Step 5: Commit
-
-Commit message:
-Iteration 3: final version passing all tests
-
----
-
-# Submission Requirements
-
-Ensure your reflection.md file contains your GitHub repository URL.
-
-Your repository must include:
-- NumberProgram.java
-- NumberProgramTest.java (unchanged)
-- reflection.md (completed)
-- At least 4 commits:
-    - Initial starter project
-    - Iteration 1
-    - Iteration 2
-    - Iteration 3
-
-All JUnit tests must pass in the final version.
-
----
-
-# Key Rule
-
-Each iteration must follow this order:
-
-Use AI Tool → Update Code → Run Tests → Update reflection.md → Commit
+- How did AI responses change across prompts?
+  - The more specific the prompt was, the better AI was able to get the tests working.
+  
+- How did testing affect your changes?
+  - It makes it easier to focus on the test that failed and only make changes to those who failed.
+  
+- What did version control help you understand?
+  - It helped me understand the importance of being organized and track changes through the lif of the code.
